@@ -13,3 +13,8 @@ Scheda tecnica BeeStudio.
 3. Risposte FAQ confermate dalla dottoressa
 4. Indirizzo da allineare con la scheda Google (oggi diverso)
 5. Font ospitati nel sito, modulo Web3Forms sull'account della cliente, statistiche
+
+## Online (dicembre 2026)
+- Dominio: www.studionuovamente.it (GoDaddy, DNS verso GitHub Pages)
+- Statistiche: Cloudflare Web Analytics + contatori BeeStudio (WhatsApp, telefono, moduli)
+- Modulo contatti: nascosto finché non si collega Web3Forms (chiave della dottoressa)
